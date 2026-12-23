@@ -10,6 +10,11 @@ ABEI 的 Muse 助手这几天安装适配的工具，统一备份在这里。
 | `last30days_research` | 调研话题/人物/公司最近 30 天的真实讨论，按互动量排序并交叉验证，合成带引用的简报 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)（MIT）适配，数据层换成 Muse 现有搜索，不读浏览器 cookie |
 | `concat_video_editing` | 用本地 Concat 编辑器剪视频：裁剪、字幕、标题、导出 | [jub0t/Concat](https://github.com/jub0t/Concat) 0.2.14 |
 | `keenable_search` | 用 Keenable 搜索网页、抓取页面内容 | [keenable.ai](https://keenable.ai) 免 key 公共接口 |
+| `short_video_pipeline` | 短视频流水线：选题→脚本→分镜→生成→字幕→合成交付 | [anbeime/skill](https://github.com/anbeime/skill)（CC BY-NC 4.0）方法论改写 |
+| `viral_video_copywriting` | 口播文案：开头钩子、口播稿、标题封面、发布文案 | 同上 |
+| `ecommerce_copywriter` | 电商文案：卖点、标题、详情页、主图配文 | 同上 |
+| `product_video_creator` | 带货视频：痛点钩子→演示分镜→生成→发布文案 | 同上 |
+| `wechat_xhs_content` | 公众号文章与小红书图文稿件生成（不自动发布） | 同上 |
 
 ## Connectors（`connectors/`）
 

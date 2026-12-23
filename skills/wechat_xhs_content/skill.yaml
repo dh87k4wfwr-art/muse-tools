@@ -1,0 +1,5 @@
+name: "wechat_xhs_content"
+title: "公众号与小红书图文"
+description: "生成可直接发布的公众号文章排版稿和小红书图文（封面+多页轮播文案与配图提示词）；用户说写公众号、做小红书图文、轮播图时使用。只生成内容，不自动发布。"
+category: "Media and creation"
+include_in_prompt: true

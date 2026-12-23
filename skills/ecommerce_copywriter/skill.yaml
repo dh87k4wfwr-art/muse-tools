@@ -1,0 +1,5 @@
+name: "ecommerce_copywriter"
+title: "电商商品文案"
+description: "为商品提炼卖点，写商品标题、详情页文案、营销图文文案；用户说写商品文案、卖点、详情页、商城上架文案时使用。"
+category: "Business and marketing"
+include_in_prompt: true

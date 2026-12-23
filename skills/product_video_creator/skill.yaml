@@ -1,0 +1,5 @@
+name: "product_video_creator"
+title: "商品带货视频"
+description: "把商品信息做成带货/宣传短视频：卖点文案、故事分镜、画面提示词、字幕、成片；用户说做商品视频、带货视频、产品宣传视频时使用。"
+category: "Media and creation"
+include_in_prompt: true

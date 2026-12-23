@@ -1,0 +1,5 @@
+name: "short_video_pipeline"
+title: "短视频创作流水线"
+description: "短视频一站式创作：选题、脚本、分镜、配音、字幕到成片；用户说做一条短视频、小说转视频、口播视频、拆解/二创视频时使用。"
+category: "Media and creation"
+include_in_prompt: true
