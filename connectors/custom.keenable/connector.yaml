@@ -1,0 +1,6 @@
+id: "custom.keenable"
+title: "Keenable"
+description: "Search the web and fetch page content through Keenable's keyless public API."
+include_in_prompt: true
+require_auth: false
+aliases: ["keenable.ai"]

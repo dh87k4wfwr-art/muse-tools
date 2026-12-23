@@ -1,0 +1,5 @@
+name: "nuwa_distill"
+title: "女娲蒸馏人物视角"
+description: "输入人名后调研公开资料，提炼其心智模型、决策启发式与表达风格，生成可运行的人物视角 skill；用户说蒸馏某人、做某人视角、女娲造人时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

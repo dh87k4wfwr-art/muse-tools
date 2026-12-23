@@ -1,0 +1,5 @@
+name: "keenable_search"
+title: "Keenable web search"
+description: "Search the web and read pages with Keenable when the user asks for Keenable or wants a second search source."
+category: "Work and knowledge"
+include_in_prompt: true

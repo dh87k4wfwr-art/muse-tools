@@ -1,0 +1,5 @@
+name: "last30days_research"
+title: "最近30天调研"
+description: "调研话题、人物或公司最近30天（可调天数）的真实讨论，按互动量排序并交叉验证，合成带日期和链接引用的简报；用户说 last30days、最近30天、大家最近怎么看时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

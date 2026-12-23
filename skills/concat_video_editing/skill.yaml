@@ -1,0 +1,5 @@
+name: "concat_video_editing"
+title: "Concat video editing"
+description: "Edit the user's videos with the locally installed Concat editor over its headless MCP server when they ask to cut, trim, title, caption or export a video."
+category: "Work and knowledge"
+include_in_prompt: true
